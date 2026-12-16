@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "forecast-benchmark"
-version = "0.1.0"
+version = "1.0.0"
 description = "Run several forecast methods on history and show which one wins per account"
 readme = "README.md"
 license = { text = "MIT" }

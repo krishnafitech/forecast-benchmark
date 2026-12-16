@@ -1,0 +1,20 @@
+# Forecast benchmark
+
+Accounts: 40. Benchmarked: 40. Horizon: 12 months.
+Default method: Last year plus growth.
+
+Median test WAPE, picked method: 5.6%.
+Median test WAPE, default method: 9.6%.
+Accounts where the pick beat the default on unseen months: 26 of 40.
+
+| Method | Accounts won |
+|---|---|
+| Trend plus seasonality | 11 |
+| Trailing 12-month average | 7 |
+| Linear trend | 6 |
+| Last year plus growth | 4 |
+| Holt smoothing | 4 |
+| Last value | 3 |
+| Same month last year | 3 |
+| Trailing 3-month average | 2 |
+

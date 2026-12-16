@@ -42,6 +42,10 @@ forecast-benchmark demo --out demo_data
 
 The demo has 40 accounts with five behaviours: steady trend, seasonal, flat and noisy, step change and lumpy quarterly.
 
+## Demo output
+
+`docs/demo` holds the output of `forecast-benchmark demo --out docs/demo`: the synthetic input files, the reports, and `demo_output.txt` with what the command prints. All names and numbers are invented.
+
 ## Run on your file
 
 ```
@@ -59,11 +63,17 @@ Output:
 - `forecast.csv`: the next h months per account from the winning method
 - `summary.md`: totals and wins by method
 
+## Known limits
+
+- Monthly data only.
+- An account needs at least 2h + 3 months of history; shorter accounts are skipped.
+- A method that wins on past months is not guaranteed to win next year. Re-run it each cycle.
+
 ## Tests
 
 ```
-pip install -e ".[test]"
-pytest
+pip install -r requirements-dev.txt
+python -m pytest -q
 ```
 
 ## Notes

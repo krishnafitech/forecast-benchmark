@@ -3,4 +3,4 @@ from .core import Settings, benchmark, summarize
 from .methods import METHODS, wape
 
 __all__ = ["METHODS", "Settings", "benchmark", "summarize", "wape"]
-__version__ = "0.1.0"
+__version__ = "1.0.0"
